@@ -1,0 +1,18 @@
+# Node
+backend/node_modules/
+backend/dist/
+frontend/node_modules/
+frontend/dist/
+
+# Environment — never commit real secrets
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Docker volumes
+pgdata/
+
+# OS
+.DS_Store
+Thumbs.db
